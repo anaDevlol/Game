@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games For You</title>
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    
+    <header>
+    <a>
+        logo
+    </a>
+    <nav>
+        <a href="">Games</a>
+        <a href="">contect</a>
+        <a href="">login</a>
+    </nav>
+</header>
+<div class="divtitle">
+    <h1> Tora Mora</h1>
+</div>
+<img class="boy" src="/images/موضوع.png">
+
+    <div class="divsection">
+    <section  style="display: block;">
+        <div class="content">
+            <div class="content-page">
+                <img src="/Game/images/boy0.png">
+                <a href="Game/Memrey.html">
+                        Memory Game
+                </a>
+            </div>
+        
+            <div class="content-page">
+                <img src="images/MemoryGame.png">
+                <a href="Game/Memory.html">
+                        Memory Game
+                </a>
+            </div>
+        
+            <div class="content-page">
+                <img src="images/RPS.png">
+                <a href="ROKEPS/RSPGame.html">
+                        Roke Scissors Paper
+                </a>
+            </div>
+        
+            <div class="content-page">
+                <img src="images/XOGame.png">
+                <a href="XOGame/XO.html">
+                        X and O Game
+                </a>
+            </div>
+        
+        
+            <div class="content-page">
+                <img src="images/XOGame.png">
+                <a href="XOGame/XO.html">
+                        X and O Game
+                </a>
+            </div>
+        </div>
+     </section> 
+    </div>
+
+    <script>
+  const content = document.querySelector('.content');
+
+  // لما يلمس الشاشة يوقف
+  content.addEventListener('touchstart', () => {
+    content.style.animationPlayState = 'paused';
+  });
+
+  // لما يرفع أصبعه ترجع تكمل
+  content.addEventListener('touchend', () => {
+    content.style.animationPlayState = 'running';
+  });
+</script>
+
+</body>
+</html>

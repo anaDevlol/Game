@@ -1,0 +1,28 @@
+:root{
+    --color: rgb(2, 3, 53);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow-x: hidden;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+header{
+    margin: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    margin: 1px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--color);
+}
+
+nav a{
+   margin: 0 6px;
+}

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+
+    <link rel="stylesheet" href="/styles/header.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <header>
+    <a href="/index.html">
+        logo
+    </a>
+    <nav>
+        <a href="">Games</a>
+        <a href="">contect</a>
+        <a href="">login</a>
+    </nav>
+</header>
+
+    <h1 class="page-title">Mix Or Match</h1>
+
+    <div class="overlad-text visible">
+         Start a Game
+    </div>
+
+    <div id="game-over-text" class="overlad-text">
+        GAME OVER
+        <span class="overlad-text-small">Click to Restart</span>
+    </div>
+
+    <div id="victory-text" class="overlad-text">
+        YOU WINNER
+        <span class="overlad-text-small">Click to Restart</span>
+    </div>
+
+
+
+    <div class="game-container">
+        <div class="game-info-container">
+            <div class="game-info">
+                Time: <span id="time-remaining">70</span>
+            </div>
+            <div class="game-info">Flips:<span id="flips">0</span>
+            </div>
+        </div>
+
+        <div class="card ">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy1.png" >
+            </div>
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy8.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy7.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy4.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy5.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy6.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy4.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy1.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy5.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy2.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy3.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy6.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy2.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy8.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy3.png" >
+            </div>
+
+
+        </div>
+        <div class="card">
+
+            <div class="card-back card-face">
+                <img class="back" src="images/boy0.png" >
+            </div>
+
+            <div class="card-front card-face">
+                <img class="card-value" src="images/boy7.png" >
+            </div>
+        </div>
+        
+    </div>
+   
+
+    <script src="memory.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+:root{
+    --color: rgb(2, 3, 53);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+@font-face {
+    font-family: funky_bird;
+    src: url(/funky_bird/FunkyBird_PERSONAL_USE_ONLY.otf);
+}
+body{
+    overflow-x: hidden;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: radial-gradient(circle, rgba(91, 121, 133, 0.562) 0%, rgba(35, 64, 44, 0.513) 50%, #f2e8cf 100%);
+    
+}
+.boy{
+    position: absolute;
+    right: -3%;
+    rotate: -2deg;
+    bottom: 50px;
+    max-width: 40vw;
+    max-height: 80vh;
+    filter: drop-shadow( 0 60px 10px rgba(48, 48, 48, 0.807));
+    z-index: -1;
+}
+h1{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: left;
+    width: 100vw;
+    line-height: 0.6;
+    color: var(--color);
+    font-size: 10em;
+    font-family: funky_bird;
+    
+}
+h1::after{
+    content: "";
+    position: absolute;
+    top: -20%;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgb(255, 255, 255);
+    animation: 5s linear 1s infinite alternate slide-in;
+}
+h1::before{
+    content: "";
+    position: absolute;
+    top: 140%;
+    left: 20%;
+    width: 20px;
+    height: 20px;
+    background: rgb(255, 255, 255);
+    animation: 1.5s linear 1s infinite alternate slide-in;
+}
+@keyframes slide-in {
+    from{
+        transform: translateY(50%);
+        background: rgba(237, 134, 31, 0.649);
+        rotate: -360deg;
+    }
+    to{
+        transform: translateY(0);
+        background: rgba(244, 241, 18, 0.705);
+        rotate: 360deg;
+    }
+    
+}
+
+
+section{
+   position: absolute;
+   left: 0;
+   bottom: 20px;
+   min-width: 1440vw;
+   height: auto;
+   overflow: hidden;
+}
+.content {
+   display: flex;
+   justify-content: flex-start; /* يبدأ من اليمين */
+   align-items: center;
+   flex-flow: row nowrap;
+   gap: 15px;
+   animation: scroll-left 25s linear infinite; /* الحركة */
+   width: max-content; /* عشان ياخذ عرض العناصر كامل */
+}
+.content:hover {
+   animation-play-state: paused; /* توقف عند المرور */
+}
+
+.content .content-page{
+    display: flex;
+    flex-direction: column;
+    border: 2px solid rgba(242, 234, 234, 0.364);
+    border-radius: 15px;
+    background-color: white;
+    overflow: hidden;
+    margin-left: 10px;
+    position: relative;
+    translate: 60px;
+}
+
+.content-page img{
+    width: 100%;
+    height: 140px;
+    object-position: center;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.content-page a{
+    position: absolute;
+    bottom: -100px;
+    right: 0;
+    width: 100%;
+    height: 140px;
+    text-align: center;
+    padding: 55px;
+    line-height: 1pc;
+    text-decoration: none;
+    color: aliceblue;
+    border-radius: 7px;
+    transition: bottom .5s ease-in-out;
+}
+.content-page:hover a{
+    bottom: 0;
+    font-weight: 600;
+    background-color: var(--color);
+}
+@keyframes scroll-left {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+} 
+
+
+/* @media (max-width: 500px) {
+   
+    a::before{
+        content: "";
+        height: 20px;
+        width: 20px;
+        color: black;
+    }
+    .content:hover{
+        transform: scale(1.01);
+        cursor: pointer;
+    }
+    
+    .content-page{
+        padding: 0px;
+    }
+    .content-page img{
+        width: 100%;
+        object-position: top;
+        border-radius: 10px;
+    }
+    .content-page a{
+        height: 0;
+        text-align: center;
+        border: none;
+    }
+    .content-page a:hover{
+        font-weight: normal;
+    }
+}
+
+
+@media (min-width: 750px) {
+   
+    .content{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0px;
+    }
+    .content-page{
+        border: 2px solid;
+    }
+    .content-page img{
+        width: 600%;
+        border-radius: 10px;
+    }
+    .content-page a{
+        width: 100%;
+        height: 50px;
+        text-align: start;
+        border: none;
+        background: rgba(125, 125, 125, 0.327);
+    }
+} */
